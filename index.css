@@ -1,0 +1,59 @@
+body{
+  margin: 0;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.js-input{
+  border:2px solid black;
+  height: 30px;
+  font-size: medium;
+}
+.js-date{
+  border:2px solid black;
+  height: 32.5px;
+}
+.js-input:focus,
+.js-date:focus{
+  border: none;
+  outline: solid green;
+}
+.add-btn,.js-delete-btn{
+  width: 5rem;
+  height: 2.3rem;
+  border: none;
+  font-weight: bolder;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+.add-btn{
+  background-color: rgb(63, 233, 63);
+}
+.js-delete-btn{
+  background-color: red;
+  color: white;
+}
+.js-container{
+  display: grid;
+  grid-template-columns: 13rem 195px 60px;
+  row-gap: 1rem;
+  margin-top: 1rem;
+  align-items: center;
+}
+@media (max-width: 600px) {
+  .title{
+    text-align: center;
+  }
+  .main-container{
+    display: grid;
+    justify-content: center;
+    row-gap: 1rem;
+  }
+  .main-container button{
+    margin-left: 3.5rem;
+  }
+  .js-container{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+  }
+}
+  
